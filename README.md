@@ -1,3 +1,6 @@
+> **Ovia Inc fork** — We maintain this fork of [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) to study and evaluate a persistent agent that grows with its user — memory, skills, and tool use that compound over time — against the agent systems we build and deploy. Upstream credit: Nous Research. License: MIT (see LICENSE). This fork implies no affiliation with Nous Research. The upstream project is documented below.
+
+
 <p align="center">
   <img src="assets/banner.png" alt="Hermes Agent" width="100%">
 </p>
