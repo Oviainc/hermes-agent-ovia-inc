@@ -6,7 +6,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 Hermes Agent sits on the OVIA agent operations shelf as an evaluation target for swarm-scale agent running: a self-improving agent runtime with a built-in learning loop, skills created from experience and improved during use, session search across its own past conversations, subagent delegation for parallel workstreams, and six terminal backends from local to serverless. The evaluation question the shelf asks of it is the one Nous Research is now putting to hardware: how much agent concurrency one machine can honestly carry, and what gives first when the swarm grows.
 
@@ -20,11 +20,11 @@ The upstream project ships its own README editions in Chinese, Urdu and Spanish,
 
 ### OVIA en français
 
-OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout. Hermes Agent figure sur l'étagère des opérations d'agents d'OVIA comme cible d'évaluation pour l'exécution d'agents à grande échelle : un moteur d'agent auto-améliorant, doté d'une boucle d'apprentissage intégrée, dont la question d'évaluation est le plafond de concurrence qu'une seule machine peut honnêtement porter.
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout. Hermes Agent figure sur l'étagère des opérations d'agents d'OVIA comme cible d'évaluation pour l'exécution d'agents à grande échelle : un moteur d'agent auto-améliorant, doté d'une boucle d'apprentissage intégrée, dont la question d'évaluation est le plafond de concurrence qu'une seule machine peut honnêtement porter.
 
 ### OVIA en español
 
-OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo gestionado de principio a fin. Hermes Agent está en el estante de operaciones de agentes de OVIA como objetivo de evaluación para la ejecución de agentes a gran escala: un motor de agentes que se mejora a sí mismo, con un ciclo de aprendizaje integrado, cuya pregunta de evaluación es el techo de concurrencia que una sola máquina puede soportar con honestidad.
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: sistemas que responden, aprenden, crean, sumergen, aseguran y perduran, todo gestionado de principio a fin. Hermes Agent está en el estante de operaciones de agentes de OVIA como objetivo de evaluación para la ejecución de agentes a gran escala: un motor de agentes que se mejora a sí mismo, con un ciclo de aprendizaje integrado, cuya pregunta de evaluación es el techo de concurrencia que una sola máquina puede soportar con honestidad.
 
 ---
 
